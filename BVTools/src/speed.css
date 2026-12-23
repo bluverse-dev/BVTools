@@ -1,9 +1,0 @@
-.speed{max-width:420px;margin:auto;text-align:center}
-.speed svg{width:100%;fill:var(--text);text-anchor:middle;font-size:11px}
-.speed .track,.speed .fill{fill:none;stroke:var(--line);stroke-width:14}
-.speed .fill{stroke:var(--accent);transition:stroke-dasharray .3s}
-.speed .needle{stroke:var(--accent);stroke-width:4;stroke-linecap:round;transform-origin:150px 150px;transition:transform .3s}
-.speed .value{font-size:34px;font-weight:700}.speed .unit{fill:var(--muted)}
-.speed dl{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:12px 0}
-.speed dt,.speed small{color:var(--muted)}.speed dd{margin:0;font-size:22px}
-@media (prefers-reduced-motion:reduce){.speed *{transition:none!important}}
