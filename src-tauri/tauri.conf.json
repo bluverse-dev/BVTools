@@ -1,4 +1,0 @@
-{"productName":"BVTools","mainBinaryName":"BVTools","version":"0.1.0","identifier":"dev.bluverse.bvtools",
-"build":{"beforeDevCommand":"npm run dev","devUrl":"http://localhost:5173","beforeBuildCommand":"npm run build","frontendDist":"../dist"},
-"app":{"windows":[{"title":"BVTools","width":1000,"height":700,"minWidth":800,"minHeight":600}]},
-"bundle":{"active":true,"targets":"all","icon":["icons/icon.ico","icons/icon.png"]}}
